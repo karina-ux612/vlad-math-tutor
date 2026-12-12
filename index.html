@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Владислав Алексеевич — Репетитор по математике</title>
+  <meta name="description" content="Владислав Алексеевич — репетитор по математике (ОГЭ, ЕГЭ, 4–11 классы). Бесплатная входная онлайн-диагностика уровня знаний за 5 минут с мгновенным разбором ошибок.">
+  <meta name="theme-color" content="#16070f">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Владислав Алексеевич — Репетитор по математике (ОГЭ, ЕГЭ, 4–11 классы)">
+  <meta property="og:description" content="Бесплатная онлайн-диагностика знаний за 5 минут: 17 тестов по классам, проверка порога геометрии ОГЭ и мгновенный разбор ошибок.">
+  <meta property="og:image" content="img/vladislav.jpg">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand" id="brand-home">
+        <span class="brand-mark">ВА</span>
+        <span class="brand-text">
+          <strong>Владислав Алексеевич</strong>
+          <span>Репетитор по математике</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <button class="nav-link" type="button" id="nav-about" data-nav="about">О преподавателе</button>
+        <button class="nav-link" type="button" id="nav-diag" data-nav="subjects">Диагностика</button>
+        <button class="nav-link" type="button" id="nav-pricing" data-nav="pricing">Форматы занятий</button>
+        <a href="https://vk.me/club241645821" target="_blank" rel="noopener" class="nav-cta" id="header-contact-btn" data-vk-link>Написать в ВК</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="stage-root">
+    <!-- ЭКРАН 1: Лаконичная главная страница (минимум текста, максимум стиля) -->
+    <section class="screen is-visible" id="landing-view">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>Репетитор по математике</div>
+          <h1>Владислав <span>Алексеевич</span></h1>
+
+          <div class="author-row">
+            <img class="author-avatar" src="img/vladislav.jpg" alt="Владислав Алексеевич">
+            <p class="hero-lead">
+              Высшее образование — РАНХиГС · Действующий преподаватель частной школы ·
+              2 года в международной школе программирования и математики.
+            </p>
+          </div>
+
+          <p class="hero-sub">
+            ОГЭ, ЕГЭ, алгебра, геометрия, теория вероятностей и повышение успеваемости (4–11 классы).
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" type="button" id="btn-open-diag">
+              Узнать уровень знаний · Пройти диагностику →
+            </button>
+          </div>
+
+          <div class="hero-trust-row" aria-label="Ключевые особенности диагностики">
+            <span class="trust-chip">Бесплатно · 4–6 минут</span>
+            <span class="trust-chip">17 тестов · 4–11 классы</span>
+            <span class="trust-chip">Разбор ошибок сразу</span>
+          </div>
+
+          <div class="hero-meta-links">
+            <button class="btn-link" type="button" id="btn-open-about">Подробнее о преподавателе</button>
+            <span class="sep">·</span>
+            <button class="btn-link" type="button" id="btn-open-pricing">Форматы занятий</button>
+            <span class="sep">·</span>
+            <span class="meta-note" id="hero-work-note">Связаться можно в любое время</span>
+          </div>
+        </div>
+
+        <!-- Двухфазная интерактивная математическая сцена (не трогаем — чистая и крупная) -->
+        <aside class="math-stage" id="math-stage" aria-label="Анимация координатной плоскости и решения уравнения">
+          <div class="stage-viewport">
+            <!-- Фаза 1: Координаты и геометрия -->
+            <div class="stage-slide is-active" data-slide="0">
+              <svg class="stage-svg" viewBox="0 0 420 280" fill="none">
+                <line x1="26" y1="224" x2="394" y2="224" stroke="#e6c280" stroke-opacity="0.28" stroke-width="1.2"/>
+                <line x1="72" y1="24" x2="72" y2="254" stroke="#e6c280" stroke-opacity="0.28" stroke-width="1.2"/>
+                <polygon points="394,224 386,220 386,228" fill="#e6c280" fill-opacity="0.4"/>
+                <polygon points="72,24 68,32 76,32" fill="#e6c280" fill-opacity="0.4"/>
+
+                <path class="draw-curve" d="M 46 60 Q 152 312 258 60 T 396 88" stroke="#e6c280" stroke-width="3" stroke-linecap="round" fill="none"/>
+                <path d="M 38 194 C 125 98, 224 242, 386 114" stroke="#f472b6" stroke-opacity="0.42" stroke-width="1.8" stroke-dasharray="5 6" fill="none"/>
+
+                <g class="float-poly">
+                  <polygon points="295,56 362,178 228,178" stroke="#e6c280" stroke-width="2" fill="rgba(230, 194, 128, 0.11)"/>
+                  <line x1="295" y1="56" x2="295" y2="178" stroke="#f472b6" stroke-width="1.4" stroke-dasharray="4 4"/>
+                  <circle cx="295" cy="56" r="4.5" fill="#e6c280"/>
+                  <circle cx="362" cy="178" r="4.5" fill="#e6c280"/>
+                  <circle cx="228" cy="178" r="4.5" fill="#e6c280"/>
+                  <text x="307" y="128" fill="#fbf6f2" fill-opacity="0.8" font-size="14" font-family="Georgia, serif" font-style="italic">h</text>
+                  <text x="262" y="202" fill="#e6c280" font-size="14" font-family="Georgia, serif">a² + b² = c²</text>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Фаза 2: Плавное пошаговое решение уравнения -->
+            <div class="stage-slide" data-slide="1">
+              <div class="eq-board">
+                <div class="eq-line eq-step-1">x² − 4x = 0</div>
+                <div class="eq-line eq-sub eq-step-2">x · (x − 4) = 0</div>
+                <div class="eq-line eq-sub eq-step-3">x = 0 &nbsp; ∨ &nbsp; x − 4 = 0</div>
+                <div class="eq-line eq-ans eq-step-4">x₁ = 0 &nbsp;·&nbsp; x₂ = 4</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="stage-dots-bar">
+            <button class="stage-dot is-active" type="button" data-goto-slide="0" aria-label="Координаты"></button>
+            <button class="stage-dot" type="button" data-goto-slide="1" aria-label="Уравнение"></button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ЭКРАН 2: Выбор направления (появляется ТОЛЬКО после нажатия на кнопку диагностики) -->
+    <section class="screen hidden" id="subjects-view" aria-live="polite">
+      <div class="container flow-wrap">
+        <div class="flow-top">
+          <button class="btn-link" type="button" data-go-screen="landing">← На главную</button>
+          <span class="step-pill">Шаг 1 · Выбор направления</span>
+        </div>
+        <h2 class="flow-title">Что проверяем?</h2>
+        <p class="flow-sub">Выберите предмет или экзамен — тест займёт 4–6 минут, результат и разбор появятся сразу.</p>
+        <div class="subjects-grid" id="subjects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ЭКРАН 3: Выбор класса (4–6 для Математики, 7–11 для Алгебры и Геометрии) -->
+    <section class="screen hidden" id="grades-view" aria-live="polite">
+      <div class="container flow-wrap">
+        <div class="flow-top">
+          <button class="btn-link" type="button" data-go-screen="subjects">← К направлениям</button>
+          <span class="step-pill">Шаг 2 · Выбор класса</span>
+        </div>
+        <h2 class="flow-title" id="grades-title">Выберите класс</h2>
+        <p class="flow-sub" id="grades-sub">Задания подобраны по школьной программе выбранного класса.</p>
+        <div class="grades-grid" id="grades-grid"></div>
+      </div>
+    </section>
+
+    <!-- ЭКРАН 4: Прохождение теста -->
+    <section class="screen hidden" id="quiz-view" aria-live="polite">
+      <div class="container quiz-wrap">
+        <div class="flow-top">
+          <button class="btn-link" type="button" id="quiz-back">← Назад</button>
+          <span class="quiz-counter" id="quiz-counter">Вопрос 1 из 6</span>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress-fill" id="quiz-progress"></div>
+        </div>
+
+        <div class="quiz-card" id="quiz-card">
+          <div class="quiz-meta">
+            <span class="pill" id="quiz-test-title"></span>
+            <span class="pill pill-soft" id="quiz-topic"></span>
+          </div>
+          <h2 class="quiz-prompt" id="quiz-prompt"></h2>
+          <div class="options-list" id="quiz-options"></div>
+          <div class="quiz-footer">
+            <button class="btn btn-ghost" type="button" id="quiz-skip">Не знаю / пропустить</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЭКРАН 5: Мгновенная диагностика и разбор -->
+    <section class="screen hidden" id="result-view" aria-live="polite">
+      <div class="container result-wrap">
+        <div class="flow-top">
+          <button class="btn-link" type="button" data-go-screen="subjects">← Другой тест</button>
+          <button class="btn-link" type="button" id="result-retry">Пройти заново</button>
+        </div>
+
+        <div class="result-hero">
+          <div class="result-badge" id="result-level"></div>
+          <h2 id="result-heading"></h2>
+          <p id="result-summary"></p>
+          <div class="result-score-line">
+            <div class="score-box">
+              <span class="score-label">Верных ответов</span>
+              <strong id="result-score">0 / 0</strong>
+            </div>
+            <div class="score-box" id="geometry-box" hidden>
+              <span class="score-label">Геометрия (порог ОГЭ: 2)</span>
+              <strong id="result-geometry">0 / 3</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="alert-box hidden" id="geometry-alert"></div>
+
+        <!-- Персональный анализ и рекомендации -->
+        <div class="analysis-card" id="analysis-card">
+          <div class="analysis-kicker">Персональный анализ результата</div>
+          <h3>Рекомендации по обучению</h3>
+          <div class="analysis-grid" id="analysis-grid"></div>
+        </div>
+
+        <div class="cta-card">
+          <h3>Записаться на полную диагностику</h3>
+          <p>
+            Для уточнения деталей, подбора удобного расписания и записи на полную диагностику переходите в личные
+            сообщения нашей группы ВКонтакте — результат теста автоматически скопируется, останется только вставить его в чат.
+          </p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" id="btn-vk-diag" href="https://vk.me/club241645821" target="_blank" rel="noopener">
+              Записаться на полную диагностику в ВК →
+            </a>
+            <button class="btn btn-secondary" type="button" id="btn-copy-result">
+              Скопировать результат
+            </button>
+          </div>
+          <p class="copy-status" id="copy-status" aria-live="polite"></p>
+        </div>
+
+        <div class="breakdown-section">
+          <h3>Подробный разбор по темам</h3>
+          <div class="breakdown-list" id="breakdown-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЭКРАН 6: Форматы занятий (без сумм) -->
+    <section class="screen hidden" id="pricing-view" aria-live="polite">
+      <div class="container flow-wrap">
+        <div class="flow-top">
+          <button class="btn-link" type="button" data-go-screen="landing">← На главную</button>
+          <span class="step-pill">Форматы занятий</span>
+        </div>
+
+        <h2 class="flow-title">Занятия с Владиславом Алексеевичем</h2>
+        <p class="flow-sub">Много успешных кейсов подготовки к ОГЭ, ЕГЭ и повышения успеваемости. Связаться можно в любое время.</p>
+
+        <div class="pricing-grid">
+          <article class="price-card price-featured">
+            <div class="price-tag">Старт</div>
+            <h3>Полная диагностика</h3>
+            <p class="muted">Глубокий срез знаний и персональный план.</p>
+            <ul class="check-list">
+              <li>Онлайн-вариант по формату экзамена или класса</li>
+              <li>Подробный разбор ошибок по видеосвязи</li>
+              <li>Письменный план подготовки на 4 недели</li>
+            </ul>
+          </article>
+
+          <article class="price-card">
+            <div class="price-tag">3–4 ученика</div>
+            <h3>Мини-группа ОГЭ</h3>
+            <p class="muted">Подбор учеников близкого уровня.</p>
+            <ul class="check-list">
+              <li>Первая часть + обязательные задачи геометрии</li>
+              <li>Регулярные срезы и повторение тем</li>
+              <li>Обратная связь родителям по прогрессу</li>
+            </ul>
+          </article>
+
+          <article class="price-card">
+            <div class="price-tag">1 на 1</div>
+            <h3>ОГЭ / ЕГЭ индивидуально</h3>
+            <p class="muted">Персональный темп и гибкий график.</p>
+            <ul class="check-list">
+              <li>Интерактивная доска, объяснение без зубрёжки</li>
+              <li>Проверка ДЗ и разбор экзаменационных ловушек</li>
+              <li>Ежемесячный пробный вариант</li>
+            </ul>
+          </article>
+
+          <article class="price-card">
+            <div class="price-tag">4–11 класс</div>
+            <h3>Повышение успеваемости</h3>
+            <p class="muted">Математика, алгебра, геометрия, ВПР.</p>
+            <ul class="check-list">
+              <li>Закрытие накопившихся пробелов</li>
+              <li>Спокойная подготовка к контрольным</li>
+              <li>Короткий отчёт родителям после урока</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="pricing-cta-row">
+          <a class="btn btn-primary" href="https://vk.me/club241645821" target="_blank" rel="noopener" data-vk-link>
+            Уточнить условия и записаться в ВК →
+          </a>
+          <button class="btn btn-secondary" type="button" data-go-screen="subjects">
+            Пройти бесплатную диагностику
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- ЭКРАН 7: Подробнее о преподавателе -->
+    <section class="screen hidden" id="about-view" aria-live="polite">
+      <div class="container flow-wrap">
+        <div class="flow-top">
+          <button class="btn-link" type="button" data-go-screen="landing">← На главную</button>
+          <span class="step-pill">О преподавателе</span>
+        </div>
+
+        <div class="about-hero">
+          <div class="about-photo-card">
+            <img class="about-photo" src="img/vladislav.jpg" alt="Владислав Алексеевич — репетитор по математике">
+            <div class="about-photo-fade"></div>
+            <div class="about-photo-caption">
+              <strong>Владислав Алексеевич</strong>
+              <span>Математика · ОГЭ, ЕГЭ, 4–11 классы</span>
+            </div>
+          </div>
+
+          <div class="about-intro">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>Индивидуальный подход к каждому ученику</div>
+            <h2 class="about-title">Сильная база, современные технологии и <span>живой интерес</span> к предмету</h2>
+            <p class="about-text">
+              Выпускник <strong>РАНХиГС</strong>, действующий преподаватель частной школы и репетитор с
+              <strong>2-летним опытом работы в международной школе математики и программирования</strong>.
+            </p>
+            <p class="about-text">
+              В практике — сильные кейсы подготовки к ОГЭ и ЕГЭ на высокие баллы, уверенное повышение школьной
+              успеваемости и тёплые отзывы родителей, которым важно видеть реальный результат без стресса и зубрёжки.
+            </p>
+            <div class="about-badges">
+              <span class="about-badge">Выпускник РАНХиГС</span>
+              <span class="about-badge">Международная школа · 2 года</span>
+              <span class="about-badge">Действующий преподаватель</span>
+              <span class="about-badge">Успешные кейсы ОГЭ / ЕГЭ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-features-grid">
+          <article class="feature-card">
+            <span class="feature-num">01</span>
+            <h3>Своя онлайн-платформа</h3>
+            <p>
+              Занятия проходят на собственной платформе: ребёнок может закреплять темы и дома в свободное время,
+              а прогресс по каждому разделу виден в реальном времени.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-num">02</span>
+            <h3>Понятные авторские презентации</h3>
+            <p>
+              Вместо сухих параграфов — наглядные схемы, чёткие алгоритмы и визуальные разборы, после которых
+              сложные задачи становятся простыми и логичными.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-num">03</span>
+            <h3>Подстройка под интересы ребёнка</h3>
+            <p>
+              Подбираем темп, стиль общения и примеры под характер и увлечения ученика — уходит страх перед
+              математикой и появляется уверенность в своих силах.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-num">04</span>
+            <h3>Ясные форматы и отчёты</h3>
+            <p>
+              После уроков родители получают понятную обратную связь: что разобрали, что уже получается
+              уверенно и на чём фокусируемся дальше.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-num">05</span>
+            <h3>Удобный график и связь</h3>
+            <p>
+              Вместе подбираем комфортные дни и время занятий. Связаться и задать любой вопрос можно в любое время.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-num">06</span>
+            <h3>Результат без зубрёжки</h3>
+            <p>
+              Закрываем пробелы прошлых лет, разбираем экзаменационные ловушки и учим ребёнка рассуждать
+              самостоятельно на контрольных, ВПР, ОГЭ и ЕГЭ.
+            </p>
+          </article>
+        </div>
+
+        <div class="pricing-cta-row">
+          <a class="btn btn-primary" href="https://vk.me/club241645821" target="_blank" rel="noopener" data-vk-link>
+            Обсудить удобные дни в ВК →
+          </a>
+          <button class="btn btn-secondary" type="button" data-go-screen="subjects">
+            Пройти бесплатную диагностику
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-copy" id="footer-copy">Владислав Алексеевич · Вологда / Онлайн по всей РФ</span>
+      <div class="footer-links">
+        <button class="footer-link" type="button" data-go-screen="subjects">Диагностика</button>
+        <button class="footer-link" type="button" data-go-screen="about">О преподавателе</button>
+        <button class="footer-link" type="button" data-go-screen="pricing">Форматы</button>
+        <a class="footer-link" href="https://vk.ru/club241645821" target="_blank" rel="noopener" data-vk-group-link>Группа ВК</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="data/tests.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
